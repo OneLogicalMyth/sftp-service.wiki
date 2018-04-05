@@ -1,5 +1,5 @@
 # Endpoints
 * /getip
 * /addip
-* /adduser
+* [/adduser](adduser endpoint)
 
