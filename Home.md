@@ -1,4 +1,5 @@
 # Endpoints
 * /getip
+* /addip
 * /adduser
-* /removeip
+
