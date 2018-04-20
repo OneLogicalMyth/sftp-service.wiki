@@ -5,7 +5,8 @@ curl -X POST -H 'Content-Type: application/json' -d '{"token":"some-random-token
 # Example Response
 ```
 {
-    "username": "newuser"
+    "ip_added": "1.1.1.1"
     "password": "newpassword"
+    "username": "newuser"
 }
 ```
