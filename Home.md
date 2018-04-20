@@ -1,5 +1,7 @@
 # Endpoints
 * /getip
 * /addip
-* [/adduser](adduser endpoint)
+* /[adduser](adduser%20endpoint)
+* /getuser
+* /deluser
 
