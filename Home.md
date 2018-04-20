@@ -6,5 +6,5 @@
 * [/deluser](deluser)
 
 # Other Features
-* Maintenance
-* Blacklisting
+* [Maintenance](Maintenance)
+* [Blacklisting](Blacklisting)
