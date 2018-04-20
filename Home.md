@@ -5,3 +5,6 @@
 * [/getuser](getuser)
 * [/deluser](deluser)
 
+# Other Features
+* Maintenance
+* Blacklisting
