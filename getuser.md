@@ -1,4 +1,5 @@
 # Example Command 1
+This will get all users.
 ```
 curl -X POST -H 'Content-Type: application/json' -d '{"token":"some-random-token-string"}' http://api-service.local/getuser
 ```
@@ -29,6 +30,7 @@ curl -X POST -H 'Content-Type: application/json' -d '{"token":"some-random-token
 ]
 ```
 # Example Command 2
+This will get a single user based on username.
 ```
 curl -X POST -H 'Content-Type: application/json' -d '{"token":"some-random-token-string","username": "newuser"}' http://api-service.local/getuser
 ```
